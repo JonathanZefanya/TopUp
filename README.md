@@ -23,10 +23,10 @@ Project ini merupakan tugas kelompok untuk mata kuliah **Sistem Informasi** deng
 ### 👥 **Tim Pengembang**
 | No | Nama | Role |
 |----|------|------|
-| 1 | **Alya** | 🎨 UI/UX Designer & Frontend Developer |
-| 2 | **Natan** | 🗄️ Database Administrator & Backend Developer |
-| 3 | **Kekez** | 🔧 System Analyst & Quality Assurance |
-| 4 | **Jonathan** | 👨‍💻 Full Stack Developer & Project Manager |
+| 1 | **Alya** | ⚙️ Systems Analys |
+| 2 | **Natan** | 🔰 Project Manager |
+| 3 | **Kekez** | 📸 Documenter |
+| 4 | **Jonathan** | 👨‍💻 Full Stack Developer |
 
 ### �🎯 Solusi untuk Gamer Indonesia
 - 💳 **Tanpa Kartu Internasional** - Bayar dengan mata uang lokal
